@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Hemingway</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Open Hemingway</h1>
+        <div class="editor-container">
+            <textarea id="editor" placeholder="Paste your text here..."></textarea>
+        </div>
+        <div class="controls">
+            <button id="analyze-btn">Analyze</button>
+            <div class="llm-settings">
+                <label>
+                    <input type="checkbox" id="use-custom-llm"> Use Custom LLM
+                </label>
+                <input type="text" id="api-key" placeholder="API Key" disabled>
+            </div>
+        </div>
+        <div class="results">
+            <h2>Readability</h2>
+            <ul id="readability-results"></ul>
+            <h2>Suggestions</h2>
+            <ul id="suggestions"></ul>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.editor-container {
+    margin: 20px 0;
+}
+
+.CodeMirror {
+    height: 300px;
+    border: 1px solid #ddd;
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 15px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.llm-settings {
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    padding: 8px;
+    margin-left: 10px;
+    width: 300px;
+}
+
+.results {
+    margin-top: 20px;
+}
+
+.highlight-adverb {
+    background-color: #fff3cd;
+}
+
+.highlight-passive {
+    background-color: #f8d7da;
+}
